@@ -1,0 +1,10 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Boksarkiv",
+        "description": "Set up the Boksarkiv box-archive sensor."
+      }
+    }
+  }
+}
