@@ -6,7 +6,13 @@ import logging
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.core import HomeAssistant
 
-from .const import CONF_SCAN_INTERVAL, CONF_URL, DEFAULT_URL, DOMAIN
+from .const import (
+    CONF_SCAN_INTERVAL,
+    CONF_URL,
+    DEFAULT_SCAN_INTERVAL,
+    DEFAULT_URL,
+    DOMAIN,
+)
 from .coordinator import BoksarkivCoordinator
 
 PLATFORMS = ["sensor"]
