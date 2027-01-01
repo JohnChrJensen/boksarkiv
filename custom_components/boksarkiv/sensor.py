@@ -3,6 +3,8 @@ from __future__ import annotations
 
 from homeassistant.components.sensor import SensorEntity
 from homeassistant.config_entries import ConfigEntry
+from homeassistant.core import HomeAssistant
+from homeassistant.helpers.entity_platform import AddEntitiesCallback
 
 from .const import CONF_BOKSER, DOMAIN, ICON, SENSOR_NAME
 
@@ -37,3 +39,13 @@ class BoksarkivSensor(SensorEntity):
     @property
     def extra_state_attributes(self):
         return {"bokser": self.bokser}
+
+
+async def async_setup_entry(
+    hass: HomeAssistant,
+    entry: ConfigEntry,
+    async_add_entities: AddEntitiesCallback,
+) -> bool:
+    """Set up the Boksarkiv sensor platform."""
+    async_add_entities([BoksarkivSensor(entry)])
+    return True
