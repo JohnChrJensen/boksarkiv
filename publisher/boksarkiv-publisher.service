@@ -1,0 +1,14 @@
+[Unit]
+Description=Boksarkiv publisher - serves Vaskerom box-archive JSON over HTTP
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/publisher
+ExecStart=/opt/publisher/bin/python /opt/publisher/server.py
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

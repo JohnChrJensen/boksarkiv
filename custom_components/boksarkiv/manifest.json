@@ -1,12 +1,12 @@
 {
-  "type": "integration",
   "domain": "boksarkiv",
   "name": "Boksarkiv",
-  "version": "1.0.1",
+  "version": "2.0.0",
   "config_flow": true,
   "documentation": "https://github.com/JohnChrJensen/boksarkiv",
   "issue_tracker": "https://github.com/JohnChrJensen/boksarkiv/issues",
-  "codeowners": ["@JohnChrJensen"],
   "requirements": [],
-  "iot_class": "local_push"
+  "codeowners": ["@JohnChrJensen"],
+  "iot_class": "local_polling",
+  "homeassistant": "2024.1.0"
 }

@@ -3,8 +3,18 @@
     "step": {
       "user": {
         "title": "Boksarkiv",
-        "description": "Set up the Boksarkiv box-archive sensor."
+        "description": "Connect to the Boksarkiv publisher that serves the Vaskerom box archive.",
+        "data": {
+          "url": "Publisher URL",
+          "scan_interval": "Poll interval (seconds)"
+        }
       }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to the publisher. Check the URL and that the publisher is running."
+    },
+    "abort": {
+      "already_configured": "Boksarkiv is already configured."
     }
   }
 }
